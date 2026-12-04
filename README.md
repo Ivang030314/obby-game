@@ -18,13 +18,17 @@ Built with Python
 
 ## Project Structure
 
-### obby-game/
+### Project Structure
+
+```text
+obby-game/
 │
 ├── images/       # Game images and assets
 ├── levels/       # Level files
 ├── sounds/       # Sound effects and audio
 ├── main.py       # Main game script
 └── README.md
+```
 
 ## Getting Started
 
