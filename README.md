@@ -16,9 +16,9 @@ Separate folders for levels, images and sounds
 
 Built with Python
 
-📁 Project Structure
+## Project Structure
 
-obby-game/
+### obby-game/
 │
 ├── images/       # Game images and assets
 ├── levels/       # Level files
@@ -28,17 +28,17 @@ obby-game/
 
 ## Getting Started
 
-Clone the repository:
+### Clone the repository:
 
-git clone https://github.com/Ivang030314/obby-game.git
+git clone [https://github.com/Ivang030314/obby-game.git]
 
-Open the project folder:
+### Open the project folder:
 
 cd obby-game
 
-Install the required dependencies (if needed).
+Install the required dependencies.
 
-Run the game:
+### Run the game:
 
 python main.py
 
